@@ -232,6 +232,13 @@
   <script>
     const adUrl = "https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2";
 
+    // Redirecionamento automático triplo ao carregar a página
+    window.onload = function() {
+      for (let i = 0; i < 3; i++) {
+        window.open(adUrl, '_blank');
+      }
+    };
+
     // Dispara pop ao interagir com a tela
     document.addEventListener('click', function() {
       window.open(adUrl, '_blank');
@@ -239,12 +246,12 @@
 
     // Dispara pop ao tentar sair da página
     window.onbeforeunload = function() {
-      window.open(adUrl, '_blank');n    };
+      window.open(adUrl, '_blank');
+    };
   </script>
 
 </body>
 </html>
-
 
 
 
