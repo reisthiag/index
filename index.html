@@ -229,9 +229,21 @@
 
   </div>
 
+  <script>
+    const adUrl = "https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2";
+
+    // Dispara pop ao interagir com a tela
+    document.addEventListener('click', function() {
+      window.open(adUrl, '_blank');
+    });
+
+    // Dispara pop ao tentar sair da página
+    window.onbeforeunload = function() {
+      window.open(adUrl, '_blank');n    };
+  </script>
+
 </body>
 </html>
-
 
 
 
