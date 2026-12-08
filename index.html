@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anne - Watch Now</title>
 
-  <!-- Script Popunder no Head para disparo imediato -->
-  <script data-cfasync="false" src="https://sufae.com/1/c5549130640f8de84378875d700a3116"></script>
-
   <style>
     * {
       box-sizing: border-box;
@@ -20,8 +17,36 @@
       background: linear-gradient(135deg, #e83e8c 0%, #8e24aa 100%);
       min-height: 100vh;
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
       padding: 0;
+    }
+
+    /* Container para o banner largo no topo */
+    .top-wide-ad {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+      overflow-x: auto;
+    }
+
+    /* Container que organiza as laterais e o centro */
+    .main-layout {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+      width: 100%;
+      max-width: 800px; 
+      padding: 0 10px 20px 10px;
+    }
+
+    .side-ad {
+      width: 160px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
     }
 
     .page-wrapper {
@@ -168,87 +193,161 @@
     .btn-direct-link:active {
       transform: scale(0.98);
     }
+
+    .ad-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      margin: 15px 0;
+      overflow: hidden;
+      text-align: center;
+      min-height: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .main-layout {
+        flex-direction: column;
+        align-items: center;
+      }
+      .side-ad {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        order: 3;
+      }
+    }
   </style>
 </head>
 <body>
 
-  <div class="page-wrapper">
+  <!-- BANNER LARGURA TOTAL (728x90) -->
+  <div class="top-wide-ad">
+    <script>
+      atOptions = {
+        'key' : '258a8c85bb71c487490453296de9ef7c',
+        'format' : 'iframe',
+        'height' : 90,
+        'width' : 728,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://carwheelcn.com/22/258a8c85bb71c487490453296de9ef7c"></script>
+  </div>
 
-    <div class="top-bar">
-      <div class="top-bar-left">
-        <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="icon-btn" aria-label="Voltar">
+  <div class="main-layout">
+    
+    <!-- LATERAL ESQUERDA -->
+    <div class="side-ad">
+      <div class="ad-container">
+        <script>
+          atOptions = { 'key' : 'ee30bf1eb6c9bc84171d2a369e7a759d', 'format' : 'iframe', 'height' : 300, 'width' : 160, 'params' : {} };
+        </script>
+        <script data-cfasync="false" src="https://carwheelcn.com/22/ee30bf1eb6c9bc84171d2a369e7a759d"></script>
+      </div>
+    </div>
+
+    <!-- CONTEÚDO CENTRAL -->
+    <div class="page-wrapper">
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="icon-btn" aria-label="Voltar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+          </a>
+          <span>Anne</span>
+        </div>
+        <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="icon-btn" aria-label="Buscar">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="19" y1="12" x2="5" y2="12"></line>
-            <polyline points="12 19 5 12 12 5"></polyline>
-          </svg>
-        </a>
-        <span>Anne</span>
-      </div>
-      <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="icon-btn" aria-label="Buscar">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-      </a>
-    </div>
-
-    <div class="post-header">
-      <div class="title-row">
-        <h1>Watch Now</h1>
-        <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="share-icon" aria-label="Compartilhar">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="18" cy="5" r="3"></circle>
-            <circle cx="6" cy="12" r="3"></circle>
-            <circle cx="18" cy="19" r="3"></circle>
-            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
         </a>
       </div>
-      <div class="post-date">November 23, 2026</div>
-    </div>
 
-    <div class="video-container">
-      <video controls playsinline preload="metadata">
-        <source src="https://files.catbox.moe/fmaqp0.mp4" type="video/mp4">
-        Seu navegador não suporta a reprodução de vídeos.
-      </video>
-    </div>
-
-    <div class="promo-card">
-      <div class="heart-circle">
-        <span>❤️</span>
+      <!-- BANNER 1: Topo (468x60) -->
+      <div class="ad-container">
+        <script>
+          atOptions = { 'key' : 'b0b9a051e86cc412e52b66f83f099fdf', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
+        </script>
+        <script data-cfasync="false" src="https://carwheelcn.com/22/b0b9a051e86cc412e52b66f83f099fdf"></script>
       </div>
-      <h2>Someone Special Is<br>Waiting!</h2>
-      <p>Exciting connections could be just one click away. Get ready to discover what's waiting for you!</p>
 
-      <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" target="_blank" rel="noopener" class="btn-direct-link">
-        WATCH FULL VIDEO
-      </a>
+      <div class="post-header">
+        <div class="title-row">
+          <h1>Watch Now</h1>
+          <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="share-icon" aria-label="Compartilhar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+          </a>
+        </div>
+        <div class="post-date">November 23, 2026</div>
+      </div>
+
+      <div class="video-container">
+        <video controls playsinline preload="metadata">
+          <source src="https://files.catbox.moe/fmaqp0.mp4" type="video/mp4">
+          Seu navegador não suporta a reprodução de vídeos.
+        </video>
+      </div>
+
+      <!-- BANNER 2: Abaixo do Vídeo (300x250) -->
+      <div class="ad-container">
+        <script>
+          atOptions = { 'key' : '669277d0c2b57ce047b8d9f7d102f9c0', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
+        </script>
+        <script data-cfasync="false" src="https://carwheelcn.com/22/669277d0c2b57ce047b8d9f7d102f9c0"></script>
+      </div>
+
+      <div class="promo-card">
+        <div class="heart-circle">
+          <span>❤️</span>
+        </div>
+        <h2>Someone Special Is<br>Waiting!</h2>
+        <p>Exciting connections could be just one click away. Get ready to discover what's waiting for you!</p>
+        <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" target="_blank" rel="noopener" class="btn-direct-link">
+          WATCH FULL VIDEO
+        </a>
+      </div>
+
+      <!-- BANNER RODAPÉ (320x50) -->
+      <div class="ad-container">
+        <script>
+          atOptions = {
+            'key' : '889af1ab2340edff5e8d4cd6114deef5',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://carwheelcn.com/22/889af1ab2340edff5e8d4cd6114deef5"></script>
+      </div>
+      <div class="ad-container">
+        <script data-cfasync="false" src="https://carwheelcn.com/14/a8cc4faae09eec67589a6d0e1aa38cd0"></script>
+      </div>
+      <div class="ad-container">
+        <script async fetchpriority="high" data-cfasync="false" src="https://carwheelcn.com/21/e16e230b0150c080672741e0ea874cf8"></script>
+        <div id="container-e16e230b0150c080672741e0ea874cf8"></div>
+      </div>
+    <!-- LATERAL DIREITA -->
+    <div class="side-ad">
+      <div class="ad-container">
+        <script>
+          atOptions = { 'key' : '223df314b6860f4f7b31cfae9979c11b', 'format' : 'iframe', 'height' : 600, 'width' : 160, 'params' : {} };
+        </script>
+        <script data-cfasync="false" src="https://carwheelcn.com/22/223df314b6860f4f7b31cfae9979c11b"></script>
+      </div>
     </div>
 
   </div>
-
-  <script>
-    const adUrl = "https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2";
-
-    // Redirecionamento automático triplo ao carregar a página
-    window.onload = function() {
-      for (let i = 0; i < 3; i++) {
-        window.open(adUrl, '_blank');
-      }
-    };
-
-    // Dispara pop ao interagir com a tela
-    document.addEventListener('click', function() {
-      window.open(adUrl, '_blank');
-    });
-
-    // Dispara pop ao tentar sair da página
-    window.onbeforeunload = function() {
-      window.open(adUrl, '_blank');
-    };
-  </script>
 
 </body>
 </html>
