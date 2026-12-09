@@ -1,354 +1,98 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anne - Watch Now</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-
-    body {
-      background: linear-gradient(135deg, #e83e8c 0%, #8e24aa 100%);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 0;
-    }
-
-    /* Container para o banner largo no topo */
-    .top-wide-ad {
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      margin-bottom: 20px;
-      overflow-x: auto;
-    }
-
-    /* Container que organiza as laterais e o centro */
-    .main-layout {
-      display: flex;
-      justify-content: center;
-      align-items: flex-start;
-      gap: 20px;
-      width: 100%;
-      max-width: 800px; 
-      padding: 0 10px 20px 10px;
-    }
-
-    .side-ad {
-      width: 160px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .page-wrapper {
-      width: 100%;
-      max-width: 440px;
-      background-color: #ffffff;
-      min-height: 100vh;
-      box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .top-bar {
-      background-color: #8f7e82;
-      color: #ffffff;
-      padding: 14px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .top-bar-left {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      font-size: 1.15rem;
-      font-weight: 500;
-    }
-
-    .icon-btn {
-      background: none;
-      border: none;
-      color: inherit;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-    }
-
-    .post-header {
-      padding: 18px 20px 10px 20px;
-    }
-
-    .title-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 6px;
-    }
-
-    .title-row h1 {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: #111111;
-    }
-
-    .share-icon {
-      color: #555555;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-    }
-
-    .post-date {
-      font-size: 0.85rem;
-      color: #7a7a7a;
-    }
-
-    .video-container {
-      margin: 12px 20px;
-      background-color: #000000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .video-container video {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .promo-card {
-      margin: 20px 16px 24px 16px;
-      background-color: #ffffff;
-      border-radius: 20px;
-      padding: 30px 20px;
-      text-align: center;
-      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
-      border: 1px solid #f0f0f0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .heart-circle {
-      width: 75px;
-      height: 75px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #ff4081 0%, #c2185b 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-      box-shadow: 0 4px 15px rgba(255, 64, 129, 0.4);
-    }
-
-    .heart-circle span {
-      font-size: 35px;
-      line-height: 1;
-    }
-
-    .promo-card h2 {
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: #c2185b;
-      line-height: 1.2;
-      margin-bottom: 15px;
-    }
-
-    .promo-card p {
-      font-size: 0.95rem;
-      color: #666666;
-      line-height: 1.5;
-      margin-bottom: 25px;
-    }
-
-    .btn-direct-link {
-      display: block;
-      width: 100%;
-      padding: 16px;
-      background: linear-gradient(90deg, #ec407a 0%, #8e24aa 100%);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      border-radius: 30px;
-      box-shadow: 0 4px 15px rgba(142, 36, 170, 0.35);
-      transition: transform 0.2s;
-    }
-
-    .btn-direct-link:active {
-      transform: scale(0.98);
-    }
-
-    .ad-container {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-      margin: 15px 0;
-      overflow: hidden;
-      text-align: center;
-      min-height: 60px;
-    }
-
-    @media (max-width: 768px) {
-      .main-layout {
-        flex-direction: column;
-        align-items: center;
-      }
-      .side-ad {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        order: 3;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de Segurança</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="bg-slate-900 flex items-center justify-center min-h-screen text-white font-sans">
 
-  <!-- BANNER LARGURA TOTAL (728x90) -->
-  <div class="top-wide-ad">
+    <div id="main-container" class="text-center p-8 max-w-md w-full">
+        <div id="status-icon" class="mb-6 flex justify-center">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500"></div>
+        </div>
+        
+        <h1 id="main-title" class="text-2xl font-bold mb-2">Verificando Conexão</h1>
+        <p id="main-desc" class="text-slate-400 mb-8">Clique abaixo para validar seu acesso e entrar no site.</p>
+        
+        <button id="action-btn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-6 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg transform active:scale-95">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+            <span id="btn-text">Validar Acesso</span>
+        </button>
+        
+        <div id="progress-bar" class="mt-6 h-2 w-full bg-slate-800 rounded-full overflow-hidden hidden">
+            <div id="progress-fill" class="h-full bg-blue-500 transition-all duration-300" style="width: 0%"></div>
+        </div>
+    </div>
+
     <script>
-      atOptions = {
-        'key' : '258a8c85bb71c487490453296de9ef7c',
-        'format' : 'iframe',
-        'height' : 90,
-        'width' : 728,
-        'params' : {}
-      };
+        const links = [
+            "https://auctionr.org/4/bc929186c030ec1b46434af8304bb563",
+            "https://auctionr.org/4/1b57a66234e148727eb741bfc955d099",
+            "https://auctionr.org/4/28051f593f473c1469b59329d5a5487e",
+            "https://auctionr.org/4/52dd2f7349a876f395952719b2dd668a",
+            "https://auctionr.org/4/45478be94556d7ab4ed2ac87153cdc2b"
+        ];
+
+        let currentStep = 0;
+        const btn = document.getElementById('action-btn');
+        const btnText = document.getElementById('btn-text');
+        const title = document.getElementById('main-title');
+        const desc = document.getElementById('main-desc');
+        const progress = document.getElementById('progress-bar');
+        const fill = document.getElementById('progress-fill');
+        const icon = document.getElementById('status-icon');
+
+        btn.addEventListener('click', () => {
+            if (currentStep < links.length) {
+                // Abre o link atual em nova aba
+                window.open(links[currentStep], '_blank');
+                
+                currentStep++;
+                
+                // Atualiza a interface para o próximo clique
+                updateUI();
+            }
+        });
+
+        function updateUI() {
+            progress.classList.remove('hidden');
+            const percent = (currentStep / links.length) * 100;
+            fill.style.width = percent + '%';
+
+            if (currentStep === 1) {
+                btnText.innerText = "Confirmar Identidade";
+                title.innerText = "Quase lá...";
+                desc.innerText = "Clique novamente para confirmar que você não é um robô.";
+            } else if (currentStep === 2) {
+                btnText.innerText = "Sincronizando Dados";
+                title.innerText = "Sincronizando...";
+                desc.innerText = "Aguarde a finalização da conexão segura.";
+            } else if (currentStep === 3) {
+                btnText.innerText = "Finalizar Acesso";
+                title.innerText = "Último Passo";
+                desc.innerText = "Clique para liberar o conteúdo final.";
+            } else if (currentStep === 4) {
+                btnText.innerText = "Entrar no Site";
+                title.innerText = "Pronto!";
+                desc.innerText = "Tudo validado. Clique para acessar agora.";
+            } else {
+                // No último clique, redireciona a página principal também
+                btn.innerHTML = "Acessando...";
+                btn.classList.replace('bg-blue-600', 'bg-green-600');
+                icon.innerHTML = '<i data-lucide="check-circle" class="w-12 h-12 text-green-500"></i>';
+                lucide.createIcons();
+                
+                setTimeout(() => {
+                    window.location.href = links[links.length - 1];
+                }, 500);
+            }
+        }
+
+        lucide.createIcons();
     </script>
-    <script data-cfasync="false" src="https://carwheelcn.com/22/258a8c85bb71c487490453296de9ef7c"></script>
-  </div>
-
-  <div class="main-layout">
-    
-    <!-- LATERAL ESQUERDA -->
-    <div class="side-ad">
-      <div class="ad-container">
-        <script>
-          atOptions = { 'key' : 'ee30bf1eb6c9bc84171d2a369e7a759d', 'format' : 'iframe', 'height' : 300, 'width' : 160, 'params' : {} };
-        </script>
-        <script data-cfasync="false" src="https://carwheelcn.com/22/ee30bf1eb6c9bc84171d2a369e7a759d"></script>
-      </div>
-    </div>
-
-    <!-- CONTEÚDO CENTRAL -->
-    <div class="page-wrapper">
-      <div class="top-bar">
-        <div class="top-bar-left">
-          <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="icon-btn" aria-label="Voltar">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              <polyline points="12 19 5 12 12 5"></polyline>
-            </svg>
-          </a>
-          <span>Anne</span>
-        </div>
-        <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="icon-btn" aria-label="Buscar">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-        </a>
-      </div>
-
-      <!-- BANNER 1: Topo (468x60) -->
-      <div class="ad-container">
-        <script>
-          atOptions = { 'key' : 'b0b9a051e86cc412e52b66f83f099fdf', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
-        </script>
-        <script data-cfasync="false" src="https://carwheelcn.com/22/b0b9a051e86cc412e52b66f83f099fdf"></script>
-      </div>
-
-      <div class="post-header">
-        <div class="title-row">
-          <h1>Watch Now</h1>
-          <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" class="share-icon" aria-label="Compartilhar">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="18" cy="5" r="3"></circle>
-              <circle cx="6" cy="12" r="3"></circle>
-              <circle cx="18" cy="19" r="3"></circle>
-              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-            </svg>
-          </a>
-        </div>
-        <div class="post-date">November 23, 2026</div>
-      </div>
-
-      <div class="video-container">
-        <video controls playsinline preload="metadata">
-          <source src="https://files.catbox.moe/fmaqp0.mp4" type="video/mp4">
-          Seu navegador não suporta a reprodução de vídeos.
-        </video>
-      </div>
-
-      <!-- BANNER 2: Abaixo do Vídeo (300x250) -->
-      <div class="ad-container">
-        <script>
-          atOptions = { 'key' : '669277d0c2b57ce047b8d9f7d102f9c0', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
-        </script>
-        <script data-cfasync="false" src="https://carwheelcn.com/22/669277d0c2b57ce047b8d9f7d102f9c0"></script>
-      </div>
-
-      <div class="promo-card">
-        <div class="heart-circle">
-          <span>❤️</span>
-        </div>
-        <h2>Someone Special Is<br>Waiting!</h2>
-        <p>Exciting connections could be just one click away. Get ready to discover what's waiting for you!</p>
-        <a href="https://apiguinee.org/4/01c6757b2113bf101bf245d179ab64a2" target="_blank" rel="noopener" class="btn-direct-link">
-          WATCH FULL VIDEO
-        </a>
-      </div>
-
-      <!-- BANNER RODAPÉ (320x50) -->
-      <div class="ad-container">
-        <script>
-          atOptions = {
-            'key' : '889af1ab2340edff5e8d4cd6114deef5',
-            'format' : 'iframe',
-            'height' : 50,
-            'width' : 320,
-            'params' : {}
-          };
-        </script>
-        <script data-cfasync="false" src="https://carwheelcn.com/22/889af1ab2340edff5e8d4cd6114deef5"></script>
-      </div>
-      <div class="ad-container">
-        <script data-cfasync="false" src="https://carwheelcn.com/14/a8cc4faae09eec67589a6d0e1aa38cd0"></script>
-      </div>
-      <div class="ad-container">
-        <script async fetchpriority="high" data-cfasync="false" src="https://carwheelcn.com/21/e16e230b0150c080672741e0ea874cf8"></script>
-        <div id="container-e16e230b0150c080672741e0ea874cf8"></div>
-      </div>
-    <!-- LATERAL DIREITA -->
-    <div class="side-ad">
-      <div class="ad-container">
-        <script>
-          atOptions = { 'key' : '223df314b6860f4f7b31cfae9979c11b', 'format' : 'iframe', 'height' : 600, 'width' : 160, 'params' : {} };
-        </script>
-        <script data-cfasync="false" src="https://carwheelcn.com/22/223df314b6860f4f7b31cfae9979c11b"></script>
-      </div>
-    </div>
-
-  </div>
-
 </body>
 </html>
 
